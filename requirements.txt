@@ -1,0 +1,9 @@
+opencv-python
+numpy
+matplotlib
+pillow
+scikit-image
+ultralytics
+deepface
+tf-keras
+# Experiment 5 only: install torch + torchvision from https://pytorch.org/get-started/locally/
